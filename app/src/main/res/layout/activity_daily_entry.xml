@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/lblAgentInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Agent Info Loading..."
+        android:textSize="20sp"
+        android:layout_marginBottom="30dp"
+        android:gravity="center_horizontal" />
+
+    <EditText
+        android:id="@+id/etTaken"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Papers Taken"
+        android:inputType="number"
+        android:minHeight="48dp"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/etReturned"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Papers Returned"
+        android:inputType="number"
+        android:minHeight="48dp"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Calculate &amp; Save"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
