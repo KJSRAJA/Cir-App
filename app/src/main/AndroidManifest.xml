@@ -15,21 +15,22 @@
         android:theme="@style/Theme.CirApp">
 
         <activity
-            android:name=".AgentListActivity"
+            android:name=".SecondActivity"
+            android:exported="false" />
+
+        <!-- Main Screen -->
+        <activity
+            android:name=".MainActivity"
             android:exported="true">
+
+            <!-- Launcher Activity -->
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+
         </activity>
 
-        <activity
-            android:name=".DailyEntryActivity"
-            android:exported="false" />
-
-        <activity
-            android:name=".MainActivity"
-            android:exported="false" />
 
     </application>
 
